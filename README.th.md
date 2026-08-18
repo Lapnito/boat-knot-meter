@@ -81,7 +81,7 @@ iPhone เท่านั้น iOS 15+ ฟรี
 [lapnito.cz s.r.o.](https://lapnito.cz) — สตูดิโอพัฒนาแอปขนาดเล็กจากสาธารณรัฐเช็ก
 
 - อีเมล: tom@lapnito.cz
-- แอป iOS อื่น ๆ: [Lapnito บน App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- แอป iOS อื่น ๆ: [Lapnito บน App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - แอป Android อื่น ๆ: [Lapnito บน Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

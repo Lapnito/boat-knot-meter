@@ -81,7 +81,7 @@ iPhone فقط. iOS 15+. مجاني.
 [lapnito.cz s.r.o.](https://lapnito.cz) — استوديو من جمهورية التشيك يبني تطبيقات iOS و Android بدون إعلانات.
 
 - البريد: tom@lapnito.cz
-- المزيد من تطبيقات iOS: [Lapnito على App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- المزيد من تطبيقات iOS: [Lapnito على App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - المزيد من تطبيقات Android: [Lapnito على Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

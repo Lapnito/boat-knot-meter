@@ -81,7 +81,7 @@ iPhone saja. iOS 15+. Gratis.
 [lapnito.cz s.r.o.](https://lapnito.cz) — studio pengembangan kecil dari Republik Ceko.
 
 - Email: tom@lapnito.cz
-- Aplikasi iOS lainnya: [Lapnito di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Aplikasi iOS lainnya: [Lapnito di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Aplikasi Android lainnya: [Lapnito di Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

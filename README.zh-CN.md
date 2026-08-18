@@ -81,7 +81,7 @@
 [lapnito.cz s.r.o.](https://lapnito.cz) — 来自捷克共和国的小型独立开发工作室，专注于无广告、隐私优先的 iOS 和 Android 应用。
 
 - 邮箱: tom@lapnito.cz
-- 更多 iOS 应用: [App Store 上的 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- 更多 iOS 应用: [App Store 上的 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - 更多 Android 应用: [Google Play 上的 Lapnito](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

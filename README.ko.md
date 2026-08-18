@@ -81,7 +81,7 @@ iPhone 전용. iOS 15+. 무료.
 [lapnito.cz s.r.o.](https://lapnito.cz) — 체코 공화국의 소규모 인디 개발 스튜디오.
 
 - 이메일: tom@lapnito.cz
-- 더 많은 iOS 앱: [App Store의 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- 더 많은 iOS 앱: [App Store의 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - 더 많은 Android 앱: [Google Play의 Lapnito](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

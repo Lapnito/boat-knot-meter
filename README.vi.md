@@ -81,7 +81,7 @@ Chỉ iPhone. iOS 15+. Miễn phí.
 [lapnito.cz s.r.o.](https://lapnito.cz) — studio phát triển nhỏ từ Cộng hòa Séc.
 
 - Email: tom@lapnito.cz
-- Ứng dụng iOS khác: [Lapnito trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Ứng dụng iOS khác: [Lapnito trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Ứng dụng Android khác: [Lapnito trên Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---

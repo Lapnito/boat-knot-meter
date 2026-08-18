@@ -81,7 +81,7 @@
 [lapnito.cz s.r.o.](https://lapnito.cz) — चेक गणराज्य से एक छोटा डेवलपमेंट स्टूडियो।
 
 - ईमेल: tom@lapnito.cz
-- अधिक iOS ऐप्स: [Lapnito App Store पर](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- अधिक iOS ऐप्स: [Lapnito App Store पर](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - अधिक Android ऐप्स: [Lapnito Google Play पर](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
 ---
