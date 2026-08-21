@@ -84,6 +84,33 @@ iPhone saja. iOS 15+. Gratis.
 - Aplikasi iOS lainnya: [Lapnito di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Aplikasi Android lainnya: [Lapnito di Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter: Anchor Watch",
+  "description": "Boat Knot Meter mengubah iPhone Anda menjadi pengukur kecepatan GPS laut: menampilkan kecepatan dalam knot (SOG) dan haluan terhadap dasar (COG), menjaga tempat berlabuh dengan alarm jangkar hanyut, dan memperingatkan bila melewati batas kecepatan tanpa ombak. Merekam pelayaran dan mengekspornya ke GPX atau CSV. Bekerja offline, tanpa iklan dan tanpa pengumpulan data.",
+  "inLanguage": "id",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">Dibuat dengan ❤️ di Republik Ceko oleh <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

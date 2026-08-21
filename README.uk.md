@@ -106,6 +106,33 @@ Waiting / OK / Weak / Lost. Glitch-guard пригнічує стрибки бі�
 - **E-mail:** tom@lapnito.cz
 - **Більше додатків в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter (лаг у вузлах і якірна вахта)",
+  "description": "Boat Knot Meter перетворює iPhone на GPS-лаг: показує швидкість у вузлах (SOG) і курс відносно дна (COG), стежить за якірною стоянкою з тривогою про дрейф якоря та попереджає про перевищення безхвильової швидкості. Записує маршрут і експортує його у GPX чи CSV. Працює офлайн, без реклами та збору даних.",
+  "inLanguage": "uk",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">Зроблено з ❤️ у Чехії — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

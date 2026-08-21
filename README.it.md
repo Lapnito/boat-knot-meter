@@ -115,6 +115,33 @@ Realizzata da **lapnito.cz s.r.o.** (Lapnito Development Studio).
 - **Email:** tom@lapnito.cz
 - **Altre app su App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter: Anchor Watch",
+  "description": "Boat Knot Meter trasforma l'iPhone in un solcometro GPS: mostra la velocità in nodi (SOG) e la rotta sul fondo (COG), sorveglia l'ancoraggio con allarme di arare e avvisa se superi la velocità a scia zero. Registra la navigazione ed esporta in GPX o CSV. Funziona offline, senza pubblicità e senza raccolta dati.",
+  "inLanguage": "it",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">Fatto con ❤️ in Repubblica Ceca da <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

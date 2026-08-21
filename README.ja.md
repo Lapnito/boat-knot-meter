@@ -84,6 +84,33 @@ iPhone 専用。iOS 15+。無料。
 - 他の iOS アプリ: [App Store の Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - 他の Android アプリ: [Google Play の Lapnito](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter（ノットメーター・アンカーウォッチ）",
+  "description": "Boat Knot Meter は iPhone を GPS ノットメーターに変えます。対地速力（SOG）をノットで、対地針路（COG）を表示し、走錨アラームで錨泊を見張り、ノーウェイク速度を超えると警告します。航程を記録して GPX や CSV に書き出せます。完全オフラインで動作し、広告もデータ収集もありません。",
+  "inLanguage": "ja",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">チェコ共和国で <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> が ❤️ を込めて制作</p>

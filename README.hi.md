@@ -84,6 +84,33 @@
 - अधिक iOS ऐप्स: [Lapnito App Store पर](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - अधिक Android ऐप्स: [Lapnito Google Play पर](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter (नॉट मीटर और एंकर वॉच)",
+  "description": "Boat Knot Meter आपके iPhone को जीपीएस नॉट मीटर बना देता है: यह गति नॉट में (SOG) और ज़मीन के सापेक्ष दिशा (COG) दिखाता है, एंकर खिसकने पर अलार्म देकर लंगर की निगरानी करता है और नो-वेक गति पार करने पर चेतावनी देता है। यात्रा रिकॉर्ड कर GPX या CSV में निर्यात करता है। पूरी तरह ऑफ़लाइन, बिना विज्ञापन और बिना डेटा संग्रह के।",
+  "inLanguage": "hi",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">चेक गणराज्य में ❤️ से बना <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> द्वारा</p>

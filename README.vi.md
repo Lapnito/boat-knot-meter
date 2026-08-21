@@ -84,6 +84,33 @@ Chỉ iPhone. iOS 15+. Miễn phí.
 - Ứng dụng iOS khác: [Lapnito trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Ứng dụng Android khác: [Lapnito trên Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
 
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Boat Knot Meter: Anchor Watch",
+  "description": "Boat Knot Meter biến iPhone thành đồng hồ tốc độ GPS đi biển: hiển thị tốc độ theo hải lý/giờ (SOG) và hướng đi thực (COG), canh neo bằng báo động trôi neo và cảnh báo khi vượt tốc độ không tạo sóng. Ứng dụng ghi lại hải trình và xuất ra GPX hoặc CSV. Hoạt động ngoại tuyến, không quảng cáo, không thu thập dữ liệu.",
+  "inLanguage": "vi",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "NavigationApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
+  "fileSize": "24.6 MB",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
+  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+}
+```
+
 ---
 
 <p align="center">Được tạo với ❤️ tại Cộng hòa Séc bởi <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
