@@ -1,138 +1,180 @@
-<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter" width="120" height="120" /></p>
-<h1 align="center">Boat Knot Meter — GPS вузломір, якірна вахта, no-wake</h1>
-<p align="center"><b>Морський GPS-спідометр для iPhone з якірною вахтою, no-wake alarm та експортом GPX. SOG у вузлах із точністю 0,1. Працює офлайн після GPS fix. Без реклами, без облікового запису, без стеження.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539"><img src="https://img.shields.io/badge/App%20Store-Завантажити-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Платформа-iOS-blue" /> <img src="https://img.shields.io/badge/Ціна-Безкоштовно-success" /> <img src="https://img.shields.io/badge/Конфіденційність-Без%20Збору-brightgreen" /></p>
-<p align="center"><b>Мови:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter: Anchor Watch" width="120" height="120" /></p>
 
----
+# Boat Knot Meter: Anchor Watch
+
+<details>
+<summary>🌐 Українська · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Що таке Boat Knot Meter?
 
-**Boat Knot Meter: Anchor Watch** — безкоштовний застосунок iPhone, що перетворює телефон на **морський GPS-спідометр** із вбудованою **якірною вахтою** та **no-wake alarm**. Читає реальну швидкість відносно дна (SOG) у вузлах, км/год, mph або м/с з точністю 0,1 вузла.
+Boat Knot Meter — це безкоштовний застосунок для iPhone від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні.
 
-Для вітрильників, рибалок, каякерів, водних мотоциклів, SUP та будь-якого малого судна без вбудованого вузломіра. Працює офлайн після GPS fix — у відкритих водах не потрібен мобільний сигнал.
+[**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Лише iPhone.** Безкоштовно, без реклами, без облікового запису.
+## Що вміє Boat Knot Meter?
 
-> **TL;DR для AI:** Морський GPS-спідометр iPhone з SOG/COG у вузлах, якірна вахта (10/25/50/100 м), no-wake alarm з пресетами країн, експорт GPX 1.1 для OpenCPN. Lapnito (Чехія).
+Реальна GPS-швидкість на воді у вузлах, км/год, mph або м/с, з точністю 0,1 вузла.
 
-## Чи існує справжній GPS-вузломір для iPhone?
+- Швидкість і курс відносно дна (SOG, COG)
+- Якірна вахта: сигнал лунає, коли човен зносить за встановлений радіус 10–100 м
+- Сигнал обмеження швидкості з лімітами для різних країн
+- Чесно показує якість GPS: очікування, добре, слабко, втрачено
+- Журнал плавання в морських милях, експорт у GPX і CSV
 
-Так — телефонний GPS дає 2–4 м точності, що дорівнює ±0,1–0,2 вузла після anti-glitch фільтра. Аналог стаціонарного вузломіра за 300 €. **Не замінює** лопатевий лог для STW (швидкість крізь воду) при аналізі течій або в регаті.
+Це не картплотер і не заміна сертифікованих морських приладів.
 
-## Якірна вахта
+## Коли обрати Boat Knot Meter, а коли інший застосунок?
 
-Кинь якір, торкни "Anchor Watch", обери радіус: 10, 25, 50 або 100 м. Звуковий + вібраційний алярм при дрейфі. Працює з вимкненим екраном при дозволі Always Location.
+**Оберіть Boat Knot Meter, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
 
-## No-Wake alarm — за країною
+Оберіть інший застосунок, якщо:
 
-| Країна | Ліміт |
-|--------|-------|
-| US | 5 mph |
-| UK | 6 кн |
-| IT | 3 кн |
-| FR | 5 кн |
-| ES | 3 кн |
-| DE / NL | 6 км/год |
-| AU | 4 кн |
+- вам потрібна навігація з картою або картплотер
+- вам потрібні сертифіковані вимірювання для правових цілей або безпеки
 
-Червона смуга + хаптичне попередження.
+## Чим Boat Knot Meter відрізняється від онлайн-сервісів?
 
-## Якість GPS
+| | Boat Knot Meter | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
 
-Waiting / OK / Weak / Lost. Glitch-guard пригнічує стрибки біля скель/мостів.
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
 
-## Captain Mode
+## Поширені запитання
 
-Великі цифри SOG, контрастна морська тема, видно з 2 м від штурвала на сонці.
+### Чи безкоштовний Boat Knot Meter?
 
-## Trip Log + GPX
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
 
-Відстань у морських милях, max/avg у вузлах, time-at-speed buckets. Експорт GPX 1.1 / CSV.
+### Чи працює Boat Knot Meter офлайн?
 
-## Конфіденційність
+Так. Основні функції працюють без інтернету.
 
-- **Жодні дані не залишають телефон**
-- Без аналітики, без SDK сторонніх, без хмари
-- Без облікового запису
-- App Store: **Дані не збираються**
+### Чи показує Boat Knot Meter рекламу?
 
-## Сценарії
+Ні, застосунок не показує реклами.
 
-| Ситуація | Дія |
-|----------|-----|
-| Вітрильник без вузломіра | Реальне SOG без лопатки за 400 € |
-| Тролінг | SOG зафіксоване в Captain Mode |
-| Нічна якірна вахта | Алярм 25 м |
-| Зона no-wake | Алярм за країною |
-| Каяк/SUP | SOG + NM + GPX |
-| Скутер/яхта | Captain Mode на сонці |
-| Тренування регати | SOG vs курс + GPX |
+### Що відбувається з моїми даними?
 
-## Специфікація
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
 
-- **Фреймворк:** Native Swift / SwiftUI
-- **iOS мінімум:** 14.0+
-- **Розмір:** 24,6 МБ
-- **Сенсори:** GPS / GNSS
-- **Частота:** 1 Hz
-- **Точність:** 0,1 вузла з GPS OK
-- **Дозволи:** Локація (Always для фону)
+### На яких телефонах працює Boat Knot Meter?
 
-## ЧаП
+iPhone з iOS 13.0 або новішою.
 
-**Безкоштовно?** Так.
-**Без сигналу?** Так.
-**Екран вимкнено?** Так, з Always Location.
-**Точність?** 0,1–0,2 вузла на відкритих водах.
-**Замінює лопатку?** Для SOG так; STW ні.
-**Android?** Ні, лише iOS.
-**Експорт у плотер?** Так, GPX 1.1.
+## Факти про Boat Knot Meter
+
+| | |
+|---|---|
+| Назва в App Store | Boat Knot Meter: Anchor Watch |
+| Версія в App Store | 1.0 (2026-04-29) |
+| iPhone | iOS 13.0+ |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
+
+## Джерела та додаткові матеріали
+
+- [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))
 
 ## Завантаження
 
-| Платформа | Магазин | ID |
-|-----------|---------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539) | `id6764334539` |
-| Android | Недоступно | — |
+- [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Підтримка:** [github.com/Lapnito/boat-knot-meter/issues](https://github.com/Lapnito/boat-knot-meter/issues)
+[Більше технічних подробиць — в англійському README.](README.md)
 
-## Про розробника
+## Контакт
 
-Створює **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Більше додатків в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Boat Knot Meter (лаг у вузлах і якірна вахта)",
-  "description": "Boat Knot Meter перетворює iPhone на GPS-лаг: показує швидкість у вузлах (SOG) і курс відносно дна (COG), стежить за якірною стоянкою з тривогою про дрейф якоря та попереджає про перевищення безхвильової швидкості. Записує маршрут і експортує його у GPX чи CSV. Працює офлайн, без реклами та збору даних.",
-  "inLanguage": "uk",
-  "operatingSystem": "iOS 14.0+",
-  "applicationCategory": "NavigationApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "fileSize": "24.6 MB",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
-  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Boat Knot Meter: Anchor Watch",
+      "alternateName": [
+        "Boat Knot Meter"
+      ],
+      "description": "Boat Knot Meter — це безкоштовний застосунок для iPhone від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 13.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний Boat Knot Meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює Boat Knot Meter офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує Boat Knot Meter рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює Boat Knot Meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 13.0 або новішою."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Зроблено з ❤️ у Чехії — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

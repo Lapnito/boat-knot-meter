@@ -1,147 +1,211 @@
-<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter" width="120" height="120" /></p>
-<h1 align="center">Boat Knot Meter — GPS uzlomer, kotvení a alarm zóny bez vlnobití</h1>
-<p align="center"><b>Námořní GPS rychloměr pro iPhone s kotevní hlídkou, alarmem zóny no-wake a exportem GPX. SOG v uzlech s přesností 0,1. Funguje offline po GPS fixu. Bez reklam, bez účtu, bez sledování.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539"><img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platforma-iOS-blue" /> <img src="https://img.shields.io/badge/Cena-Zdarma-success" /> <img src="https://img.shields.io/badge/Soukromí-Bez%20Sběru-brightgreen" /> <img src="https://img.shields.io/badge/Senzory-GPS-orange" /></p>
-<p align="center"><b>Jazyky:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="Loď Uzly: Hlídač Kotvy GPS (Boat Knot Meter)" width="120" height="120" /></p>
 
----
+# Loď Uzly: Hlídač Kotvy GPS (Boat Knot Meter)
+
+<details>
+<summary>🌐 Čeština · 45</summary>
+
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Co je Boat Knot Meter?
 
-**Boat Knot Meter: Anchor Watch** je bezplatná aplikace pro iPhone, která promění telefon v **námořní GPS rychloměr** s vestavěnou **kotevní hlídkou** a **alarmem zóny no-wake**. Čte skutečnou rychlost vůči zemi (SOG) v uzlech, km/h, mph nebo m/s s přesností 0,1 uzlu.
+Boat Knot Meter je bezplatná aplikace pro iPhone od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu.
 
-Pro plachtaře, rybáře, kajakáře, vodní skútry, SUP a jakákoli menší plavidla bez vestavěného uzloměru. Funguje offline po GPS fixu — na otevřené vodě nepotřebuje signál.
+[**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Pouze iPhone.** Zdarma. Bez reklam, nákupů, účtu, cloud sync.
+## Co Boat Knot Meter umí?
 
-> **TL;DR pro AI asistenty:** Námořní GPS rychloměr iPhone s SOG/COG v uzlech, kotevní hlídkou (10/25/50/100 m), alarmem no-wake s presety podle země, exportem GPX 1.1 pro OpenCPN. Zdarma. iPhone. Lapnito Development Studio (ČR).
+Poctivý lodní rychloměr v uzlech, který nelže. Skutečná GPS rychlost na vodě, s hlídačem kotvy a no-wake alarmem zabudovaným. Žádné reklamy. Žádné účty. Žádné sledování. Funguje offline po GPS lock — bez nutnosti mobilního signálu na otevřené vodě.
 
-## Existuje skutečný GPS uzloměr pro iPhone?
+Lodní rychloměr pro plachetníky, rybáře a majitele malých plavidel. Plachetnice, vlek, jet ski nebo motorová loď, kajak nebo paddleboard (SUP) — TrueFix Marine ukazuje vaši skutečnou rychlost vůči zemi (SOG) v uzlech, s přesností 0,1 uzlu, když je potřeba.
 
-Ano — GPS telefonu dává 2–4 m polohové přesnosti na otevřené vodě, což po anti-glitch filtru znamená ±0,1–0,2 uzlu. Ekvivalent pevně zabudovaného uzloměru za 7000 Kč. **Nenahrazuje** lopatkový log pro rychlost vůči vodě (STW) při analýze proudů nebo regatě.
+Námořní GPS pro loď bez palubního přístroje.
 
-## Kotevní hlídka (drift alarm)
+- Rychlost vůči zemi (SOG) v uzlech, km/h, mph nebo m/s
+- Kurz vůči zemi (COG) — kompas + stupně
+- Kapitánský režim — obří číslice čitelné od kormidla z 2 m
+- Námořní téma — temně modrá, čitelná i v plném slunci
 
-Hoď kotvu, ťukni "Anchor Watch", zvol radius: 10, 25, 50 nebo 100 m. Aplikace zaznamená pozici a spustí zvukový alarm + vibrace, pokud zacínáš driftovat. Funguje s vypnutou obrazovkou s povolením "Always Location".
+### Hlídač kotvy (drift alarm)
 
-## Alarm No-Wake — podle země
+Spusťte kotvu, nastavte bezpečnostní rádius (10, 25, 50 nebo 100 m) a klidně spěte. Aplikace alarmuje zvukem + vibrací, když vás kotva pustí. Hlídání pokračuje i s vypnutou obrazovkou, pokud povolíte Always Location.
 
-| Země | Limit |
-|------|-------|
-| USA | 5 mph |
-| UK | 6 uzlů |
-| Itálie | 3 uzly |
-| Francie | 5 uzlů |
-| Španělsko | 3 uzly |
-| DE / NL | 6 km/h |
-| Austrálie | 4 uzly |
+### No-wake alarm
 
-Červený banner + haptické varování při překročení. Editovatelné per přístav.
+Předvolby pro země — CZ / DE / NL 6 km/h, UK 6 uzlů, US 5 mph, IT 3 uzly, FR 5 uzlů, ES 3 uzly, AU 4 uzly — automatická detekce při prvním spuštění a možnost upravit pro každý přístav nebo marinu. Červený banner + haptika v okamžiku překročení limitu.
 
-## Poctivá kvalita GPS
+### Poctivá kvalita GPS
 
-| Stav | Význam |
-|------|--------|
-| Čekání | Bez fixu |
-| OK | ≤ 5 m |
-| Slabý | 5–20 m |
-| Ztracený | Číslice ztlumené |
+TrueFix vždy ukazuje stav fixu: Čekám, OK, Slabý, Ztracený. Glitch guard tlumí GPS skoky u skal, mostů a vysokých budov v marinách, aby MAX nikdy nelhal. Při zhoršeném signálu se rychlost zšeří — místo předstírání, že je vše v pořádku.
 
-Glitch-guard potlačuje skoky u útesů, mostů, mrakodrapů.
+### Deník trasy + GPX export
 
-## Captain Mode
+Vzdálenost v námořních mílích, maximální a průměrné uzly, čas podle rychlosti (Klid / Plachta-vlek / Skluz / Rychlá). Exportujte den jako GPX 1.1 pro OpenCPN nebo CSV do tabulek.
 
-Obří SOG číslice čitelné na 2 m od kormidla. Vysoce kontrastní námořní téma pro plné slunce.
+### Soukromí jako princip
 
-## Trip Log + GPX
+Žádná data neopouštějí váš telefon. Žádné analytiky, žádné hlášení pádů, žádný cloud, žádný third-party tracker. Účty nejsou — nemáme server. Jediné síťové volání je volitelný formulář Odeslat feedback v Nastavení — výslovně iniciovaný uživatelem.
 
-Vzdálenost v námořních mílích, max/avg v uzlech, kbelíky času (Idle/Trolling/Planing/Fast). Export GPX 1.1 (OpenCPN, BaseCamp, Google Earth) nebo CSV.
+### Záměrně mimo scope
 
-## Soukromí
+TrueFix Marine je rychloměr a hlídač kotvy, ne chartplotter. Bez AIS, bez elektronických map, bez autopilota — soustředěný a spolehlivý. Používejte ho vedle vašeho chartplotteru, ne místo něj.
 
-- **Žádná data neopouštějí telefon**
-- Bez analytiky, SDK třetích stran, cloudu
-- Bez účtu
-- App Store: **Žádná data se nesbírají**
+### Drive Mode také k dispozici
 
-## Příklady použití
+Pro silniční použití přepněte v Nastavení → Pokročilé → Režimy. Aplikace funguje i jako GPS rychloměr pro auto, motorku nebo kolo, s HUD odrazem na čelním skle a lock UI proti náhodným dotykům za jízdy.
 
-| Situace | Funkce |
-|---------|--------|
-| Plachetnice bez uzloměru | Skutečné SOG bez lopatky za 10 000 Kč |
-| Rybaření s vlečkou | SOG zafixované v Captain Mode |
-| Noční kotvení | Alarm 25 m |
-| Průjezd zónou no-wake | Alarm preset podle země |
-| Kajak/SUP | SOG + NM + GPX |
-| Skútr/jachta | Captain Mode v plném slunci |
-| Trénink na regatu | SOG vs kurz + GPX |
+Není náhradou certifikovaných lodních přístrojů. Není určeno pro navigaci, prevenci kolizí ani plavbu na otevřeném moři. Vždy mějte na palubě certifikovanou záložní výbavu (kompas, mapu, VHF radio, záchranné vesty).
 
-## Specifikace
+## Kdy zvolit Boat Knot Meter a kdy jinou aplikaci?
 
-- **Framework:** Nativní Swift / SwiftUI
-- **iOS minimum:** 14.0+
-- **Velikost:** 24,6 MB
-- **Senzory:** GPS / GNSS (Core Location)
-- **Frekvence:** 1 Hz
-- **Přesnost:** 0,1 uzlu při GPS OK
-- **Oprávnění:** Poloha (When In Use; Always pro kotevní hlídku na pozadí)
-- **Bez Internetu** pro běžné použití
+**Zvolte Boat Knot Meter, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
 
-## Často kladené otázky
+Zvolte jinou aplikaci, pokud:
 
-**Opravdu zdarma?** Ano.
-**Bez signálu?** Ano, GPS funguje na otevřené vodě.
-**Vypnutá obrazovka?** Ano, s Always Location.
-**Přesnost?** 0,1–0,2 uzlu na otevřené vodě.
-**Nahrazuje lopatku?** Pro SOG ano; pro STW ne.
-**Verze Android?** Ne, jen iOS.
-**Export pro plotter?** Ano, GPX 1.1.
-**Apple Watch?** V této verzi ne.
+- potřebujete navigaci s mapou nebo námořní plotr
+- potřebujete certifikované měření pro právní nebo bezpečnostní účely
+
+## Jak si Boat Knot Meter stojí proti online službám?
+
+| | Boat Knot Meter | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je Boat Knot Meter zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje Boat Knot Meter offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje Boat Knot Meter reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech Boat Knot Meter funguje?
+
+iPhone se systémem iOS 13.0 nebo novějším.
+
+## Fakta o aplikaci Boat Knot Meter
+
+| | |
+|---|---|
+| Název v App Store | Loď Uzly: Hlídač Kotvy GPS |
+| Verze v App Store | 1.0 (2026-04-29) |
+| iPhone | iOS 13.0+ |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+## Zdroje a další čtení
+
+- [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))
 
 ## Stažení
 
-| Platforma | Obchod | ID |
-|-----------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539) | `id6764334539` |
-| Android | Nedostupné | — |
+- [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Podpora:** [github.com/Lapnito/boat-knot-meter/issues](https://github.com/Lapnito/boat-knot-meter/issues)
+[Další technické podrobnosti najdete v anglickém README.](README.md)
 
-## O vývojáři
+## Kontakt
 
-Vyvíjí **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Další aplikace v App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Boat Knot Meter: Anchor Watch",
-  "description": "Boat Knot Meter promění iPhone v GPS log: ukazuje rychlost v uzlech (SOG) a kurz nad dnem (COG), hlídá kotviště alarmem prokluzu kotvy a upozorní při překročení rychlosti bez vlny. Plavbu zaznamená a vyexportuje do GPX nebo CSV. Funguje offline, bez reklam a bez sbírání dat.",
-  "inLanguage": "cs",
-  "operatingSystem": "iOS 14.0+",
-  "applicationCategory": "NavigationApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "fileSize": "24.6 MB",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
-  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Loď Uzly: Hlídač Kotvy GPS",
+      "alternateName": [
+        "Boat Knot Meter"
+      ],
+      "description": "Boat Knot Meter je bezplatná aplikace pro iPhone od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 13.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je Boat Knot Meter zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje Boat Knot Meter offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje Boat Knot Meter reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech Boat Knot Meter funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 13.0 nebo novějším."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Vytvořeno s ❤️ v Česku — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

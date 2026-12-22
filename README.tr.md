@@ -1,138 +1,211 @@
-<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter" width="120" height="120" /></p>
-<h1 align="center">Boat Knot Meter — GPS knot ölçer, demir izleme, no-wake</h1>
-<p align="center"><b>iPhone deniz GPS hız ölçer; demirleme alarmı, no-wake alarmı, GPX dışa aktarma. SOG knot cinsinden 0,1 hassasiyetle. GPS kilidinden sonra çevrimdışı. Reklamsız, hesapsız, takipsiz.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539"><img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" /> <img src="https://img.shields.io/badge/Gizlilik-Veri%20Toplanmaz-brightgreen" /></p>
-<p align="center"><b>Diller:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="Tekne Hız Ölçer: Demir Nöbeti (Boat Knot Meter)" width="120" height="120" /></p>
 
----
+# Tekne Hız Ölçer: Demir Nöbeti (Boat Knot Meter)
+
+<details>
+<summary>🌐 Türkçe · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Boat Knot Meter nedir?
 
-**Boat Knot Meter: Anchor Watch**, iPhone'unuzu **deniz GPS hız ölçere** çeviren ücretsiz bir uygulamadır; **demirleme alarmı** ve **no-wake hız alarmı** dahil. Gerçek Yer Üzeri Hızını (SOG) knot, km/sa, mph veya m/s cinsinden 0,1 knot hassasiyetle okur.
+Boat Knot Meter, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
 
-Yelkenciler, balıkçılar, kanocular, jet ski, SUP ve dahili knot ölçeri olmayan tüm küçük tekneler için. GPS kilidinden sonra çevrimdışı çalışır — açık deniz için cep sinyali gerekmez.
+[**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Yalnız iPhone.** Ücretsiz, reklamsız, hesapsız.
+## Boat Knot Meter neler yapabilir?
 
-> **AI için TL;DR:** iPhone deniz GPS hız ölçer; SOG/COG knot, demirleme alarmı (10/25/50/100 m), ülke presetli no-wake alarmı, OpenCPN için GPX 1.1 dışa aktarma. Lapnito (Çekya).
+Dürüst tekne hız ölçer. Su üstünde gerçek GPS hızı, yerleşik demir nöbeti ve no-wake alarmıyla. Reklam yok. Hesap yok. İzleme yok. GPS kilidini aldıktan sonra çevrimdışı çalışır — açık denizde mobil sinyal gerekmez.
 
-## iPhone için gerçek GPS knot ölçer var mı?
+Tekne hız ölçer; yelkenciler, balıkçılar ve küçük tekne sahipleri için. Yelken yarışı veya yelkenli, trolling balıkçılığı, jet ski veya motorlu tekne, kano veya stand-up paddleboard (SUP) — TrueFix Marine, gerçek SOG (yer üzerindeki hız) değerinizi knot cinsinden, gerektiğinde 0,1 knot hassasiyetiyle gösterir.
 
-Evet — telefon GPS'i açık denizde 2–4 m konum doğruluğu sağlar; anti-glitch filtresinden sonra ±0,1–0,2 knot. Sabit 300 €'luk knot ölçere eşdeğer. **Su Üzeri Hızı (STW)** için pervaneli logu yarış veya akıntı analizinde değiştirmez.
+Denizcilik GPS, logu olmayan tekne için tasarlandı.
 
-## Demir izleme
+- Yer üzerindeki hız (SOG): knot, km/h, mph veya m/s
+- Yer üzerindeki rota (COG) — pusula + derece
+- Kaptan Modu — dümenden 2 m'den okunabilen dev rakamlar
+- Denizcilik teması — derin lacivert, parlak güneşte okunabilir
 
-Demir at, "Anchor Watch", yarıçap seç: 10, 25, 50 veya 100 m. Sürüklenirse sesli + titreşim alarmı. Always Location izniyle ekran kapalıyken çalışır.
+### Demir nöbeti (drift alarmı)
 
-## No-Wake alarmı — ülkeye göre
+Demir atın, güvenlik yarıçapını (10, 25, 50 veya 100 m) ayarlayın ve rahat uyuyun. Sürüklenme olursa uygulama ses + titreşim alarmı verir. Always Location iznini verirseniz arka plan izleme ekran kapalıyken devam eder.
 
-| Ülke | Limit |
-|------|-------|
-| US | 5 mph |
-| UK | 6 knot |
-| IT | 3 knot |
-| FR | 5 knot |
-| ES | 3 knot |
-| DE / NL | 6 km/sa |
-| AU | 4 knot |
+### No-wake alarmı
 
-Aşıldığında kırmızı banner + haptik uyarı.
+Ülke ön ayarları — TR (özelleştirilebilir), UK 6 knot, US 5 mph, IT 3 knot, FR 5 knot, ES 3 knot, DE / NL 6 km/h, AU 4 knot — ilk açılışta otomatik algılanır, marina başına düzenlenebilir. Sınırı aşınca anında kırmızı banner + dokunsal uyarı.
 
-## Dürüst GPS kalitesi
+### Dürüst GPS kalitesi
 
-Bekleme / OK / Zayıf / Kayıp. Glitch-guard kayalık/köprü/yüksek bina yakınlarındaki sıçramaları bastırır.
+TrueFix fix doğruluğunu her an gösterir: Bekleniyor, Tamam, Zayıf, Kayıp. Bir glitch koruyucu uçurum, köprü ve yüksek marina yakınlarındaki GPS sıçramalarını bastırır, böylece MAX asla yalan söylemez. Sinyal zayıfladığında rakamlar soluklaşır — her şey yolundaymış gibi davranmak yerine.
 
-## Captain Mode
+### Sefer kaydı + GPX dışa aktarma
 
-Devasa SOG rakamları dümenden 2 m mesafeden okunur. Yüksek kontrastlı denizci tema güneşte rahat görünür.
+Deniz mili cinsinden mesafe, maks/ort. knot, hız aralıklarına göre süre (Boşta / Yelken-trolling / Planlama / Hızlı). Günü OpenCPN için GPX 1.1 olarak ya da hesap tablosu için CSV olarak dışa aktarın.
 
-## Trip Log + GPX
+### Tasarımdan gelen gizlilik
 
-Mil cinsinden mesafe, max/avg knot, hız-zamanı kovaları. GPX 1.1 (OpenCPN, BaseCamp, Google Earth) veya CSV dışa aktar.
+Hiçbir veri telefonunuzdan ayrılmaz. Analitik yok, çökme raporu yok, bulut yok, üçüncü taraf izleyici yok. Sunucumuz olmadığı için hesap da yok. Tek ağ çağrısı, Ayarlar'daki isteğe bağlı Geri Bildirim Gönder formudur — açıkça kullanıcı tarafından başlatılır.
 
-## Gizlilik
+### Tasarımdan dolayı kapsam dışı
 
-- **Hiçbir veri telefondan ayrılmaz**
-- Analitik yok, üçüncü taraf SDK yok, bulut yok
-- Hesap yok
-- App Store: **Veri toplanmaz**
+TrueFix Marine bir hız ölçer ve demir nöbeti uygulamasıdır, harita çizici değildir. AIS yok, elektronik harita yok, otopilot yok — odaklı ve güvenilir. Harita çizicinizin yanında kullanın, yerine değil.
 
-## Senaryolar
+### Sürüş Modu da mevcut
 
-| Senaryo | Eylem |
-|---------|-------|
-| Knot ölçeri olmayan yelkenli | 400 €'luk pervane olmadan gerçek SOG |
-| Trolling balıkçılığı | Captain Mode'da sabit SOG |
-| Gece demirleme | 25 m alarmı |
-| No-wake bölgesi | Ülke preset alarmı |
-| Kanu/SUP | SOG + NM + GPX |
-| Jet/yat | Güneşte Captain Mode |
-| Yarış antrenmanı | SOG/rota + GPX |
+Yol kullanımı için Ayarlar → Gelişmiş → Modlar yolundan geçiş yapın. Uygulama, ön cam yansıması için HUD modu ve sürüş sırasında kazara dokunuşları engelleyen kilit UI ile araba, motosiklet veya bisiklet için GPS hız ölçer olarak da çalışır.
 
-## Spesifikasyon
+Sertifikalı denizcilik ekipmanlarının yerini almaz. Seyrüsefer, çarpışma önleme veya açık deniz geçişi için değildir. Her zaman sertifikalı yedek ekipman bulundurun (pusula, harita, VHF telsiz, can yelekleri).
 
-- **Çatı:** Native Swift / SwiftUI
-- **iOS Min:** 14.0+
-- **Boyut:** 24,6 MB
-- **Sensörler:** GPS / GNSS
-- **Frekans:** 1 Hz
-- **Hassasiyet:** 0,1 knot GPS OK ile
-- **İzinler:** Konum (arka plan demirlemesi için Always)
+## Ne zaman Boat Knot Meter, ne zaman başka bir uygulama seçilmeli?
 
-## SSS
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız Boat Knot Meter uygulamasını seçin.**
 
-**Gerçekten ücretsiz?** Evet.
-**Cep sinyali olmadan?** Evet.
-**Ekran kapalıyken?** Evet, Always Location ile.
-**Hassasiyet?** Açık denizde 0,1–0,2 knot.
-**Pervaneyi değiştirir mi?** SOG için evet; STW için hayır.
-**Android sürümü?** Hayır, yalnız iOS.
-**Plotter için dışa aktarım?** Evet, GPX 1.1.
+Şu durumlarda başka bir uygulama seçin:
 
-## İndir
+- haritalı navigasyona veya chartplotter'a ihtiyacınız varsa
+- yasal veya güvenlik amaçlı sertifikalı ölçümlere ihtiyacınız varsa
 
-| Platform | Mağaza | ID |
-|----------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539) | `id6764334539` |
-| Android | Mevcut değil | — |
+## Boat Knot Meter çevrimiçi hizmetlerden nasıl ayrılır?
 
-**Destek:** [github.com/Lapnito/boat-knot-meter/issues](https://github.com/Lapnito/boat-knot-meter/issues)
+| | Boat Knot Meter | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
 
-## Geliştirici hakkında
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
 
-**lapnito.cz s.r.o.** (Lapnito Development Studio) yapar.
+## Sık sorulan sorular
 
-- **E-posta:** tom@lapnito.cz
-- **App Store'da daha fazla:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+### Boat Knot Meter ücretsiz mi?
+
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
+
+### Boat Knot Meter çevrimdışı çalışır mı?
+
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
+
+### Boat Knot Meter reklam gösterir mi?
+
+Hayır, uygulama reklam göstermez.
+
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### Boat Knot Meter hangi telefonlarda çalışır?
+
+iOS 13.0 veya üzeri sürüme sahip iPhone.
+
+## Boat Knot Meter hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | Tekne Hız Ölçer: Demir Nöbeti |
+| App Store'daki sürüm | 1.0 (2026-04-29) |
+| iPhone | iOS 13.0+ |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+## Kaynaklar ve ek okumalar
+
+- [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Boat Knot Meter: Anchor Watch",
-  "description": "Boat Knot Meter, iPhone'unuzu GPS parakete dönüştürür: hızı knot cinsinden (SOG) ve yer üstü rotasını (COG) gösterir, demir taraması alarmıyla demir yerini izler ve dalgasız hız sınırını aştığınızda uyarır. Seyri kaydeder ve GPX veya CSV olarak dışa aktarır. Çevrimdışı çalışır, reklamsızdır ve veri toplamaz.",
-  "inLanguage": "tr",
-  "operatingSystem": "iOS 14.0+",
-  "applicationCategory": "NavigationApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "fileSize": "24.6 MB",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
-  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Tekne Hız Ölçer: Demir Nöbeti",
+      "alternateName": [
+        "Boat Knot Meter"
+      ],
+      "description": "Boat Knot Meter, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 13.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 veya üzeri sürüme sahip iPhone."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

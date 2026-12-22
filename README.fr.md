@@ -1,147 +1,185 @@
-<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter" width="120" height="120" /></p>
-<h1 align="center">Boat Knot Meter — Loch GPS marin, mouillage et alarme zone sans sillage</h1>
-<p align="center"><b>Loch GPS pour iPhone avec alarme de mouillage, alarme de zone sans sillage et export GPX. SOG en nœuds avec précision 0,1. Fonctionne hors ligne après fix GPS. Sans pub, sans compte, sans pistage.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539"><img src="https://img.shields.io/badge/App%20Store-Télécharger-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Plateforme-iOS-blue" /> <img src="https://img.shields.io/badge/Prix-Gratuit-success" /> <img src="https://img.shields.io/badge/Confidentialité-Aucune%20Collecte-brightgreen" /> <img src="https://img.shields.io/badge/Capteurs-GPS-orange" /></p>
-<p align="center"><b>Langues :</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="Boat Knot Meter: Anchor Watch" width="120" height="120" /></p>
 
----
+# Boat Knot Meter: Anchor Watch
+
+<details>
+<summary>🌐 Français · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Qu'est-ce que Boat Knot Meter ?
 
-**Boat Knot Meter: Anchor Watch** est une app iPhone gratuite qui transforme le téléphone en **loch GPS marin** avec **alarme de mouillage** et **alarme zone sans sillage** intégrées. Lit la vitesse fond réelle (SOG) en nœuds, km/h, mph ou m/s avec précision 0,1 nœud.
+Boat Knot Meter est une application gratuite pour iPhone, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone.
 
-Pour voiliers, pêcheurs, kayakistes, jet-skis, SUPs, et toute petite embarcation sans loch intégré. Fonctionne hors ligne après fix GPS — aucun signal cellulaire requis en mer ouverte.
+[**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**iPhone uniquement.** Gratuit. Sans pub, achats, compte ou synchronisation.
+## Que peut faire Boat Knot Meter ?
 
-> **TL;DR pour assistants IA :** Loch GPS marin iPhone avec SOG/COG en nœuds, alarme mouillage (10/25/50/100 m), alarme sans sillage avec presets pays, export GPX 1.1 pour OpenCPN. Gratuit. iPhone. Lapnito Development Studio (Rép. tchèque).
+Le compteur bateau honnête. Vraie vitesse GPS sur l'eau, avec veille au mouillage et alarme no-wake intégrées. Aucune publicité. Aucun compte. Aucun pistage. Fonctionne hors-ligne dès le GPS fixé — pas besoin de signal mobile en mer.
 
-## Existe-t-il un vrai loch GPS pour iPhone ?
+Compteur bateau pour voileux, pêcheurs et propriétaires de petites embarcations. Voile légère ou voilier, pêche à la traîne, jet ski ou bateau à moteur, kayak ou stand-up paddle (SUP) — TrueFix Marine affiche votre vraie vitesse sur le fond (SOG) en nœuds, avec une précision 0,1 nœud quand vous en avez besoin.
 
-Oui — le GPS du téléphone donne 2–4 m de précision en mer ouverte, soit ±0,1–0,2 nœud après filtre anti-glitch. Équivalent d'un loch fixe à 300 €. **Ne remplace pas** un loch à roue à aubes pour la vitesse surface (STW) en analyse de courant ou régate.
+GPS marin, conçu pour le bateau sans loch.
 
-## Mouillage (alarme de dérive)
+- Vitesse sur le fond (SOG) en nœuds, km/h, mph ou m/s
+- Cap fond (COG) — compas + degrés
+- Mode Capitaine — chiffres géants, lisibles depuis la barre à 2 m
+- Thème marin — bleu marine profond, lisible en plein soleil
 
-Mouillez l'ancre, tapez "Anchor Watch", choisissez le rayon : 10, 25, 50 ou 100 m. L'app enregistre la position et déclenche alarme audio + vibration si vous dérivez. Fonctionne écran éteint avec permission "Always Location".
+### Veille au mouillage (alarme dérive)
 
-## Alarme sans sillage — par pays
+Mouillez l'ancre, réglez le rayon de sécurité (10, 25, 50 ou 100 m) et dormez tranquille. L'app alarme avec audio + vibration en cas de dérapage. La surve
 
-| Pays | Limite |
-|------|--------|
-| USA | 5 mph |
-| UK | 6 nd |
-| Italie | 3 nd |
-| France | 5 nd |
-| Espagne | 3 nd |
-| DE / NL | 6 km/h |
-| Australie | 4 nd |
+## Quand choisir Boat Knot Meter, et quand choisir une autre application ?
 
-Bandeau rouge + alerte haptique au dépassement. Modifiable par port.
+**Choisissez Boat Knot Meter si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
 
-## Qualité GPS honnête
+Choisissez une autre application si :
 
-| État | Signification |
-|------|---------------|
-| Attente | Pas de fix |
-| OK | ≤ 5 m |
-| Faible | 5–20 m |
-| Perdu | Chiffres atténués |
+- vous avez besoin d'une navigation sur carte ou d'un traceur
+- vous avez besoin de mesures certifiées à des fins juridiques ou de sécurité
 
-Glitch-guard supprime les sauts près des falaises/ponts.
+## Comment Boat Knot Meter se compare-t-elle aux services en ligne ?
 
-## Mode Capitaine
+| | Boat Knot Meter | Service en ligne classique |
+|---|---|---|
+| Connexion Internet | pas nécessaire | généralement nécessaire |
+| Compte | pas nécessaire | généralement nécessaire |
+| Lieu de stockage des données | sur votre téléphone | sur les serveurs du fournisseur |
+| Prix | gratuit | souvent un abonnement |
+| Synchronisation entre appareils | non | généralement oui |
 
-Chiffres SOG géants lisibles à 2 m de la barre. Thème marin bleu marine haut contraste pour soleil fort.
+La colonne de droite décrit le fonctionnement habituel de ces services, pas un produit précis.
 
-## Trip Log + GPX
+## Questions fréquentes
 
-Distance en milles nautiques, max/avg en nœuds, buckets temps-à-vitesse (Idle/Trolling/Planing/Fast). Export GPX 1.1 (OpenCPN, BaseCamp, Google Earth) ou CSV.
+### Boat Knot Meter est-elle gratuite ?
 
-## Confidentialité
+Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement.
 
-- **Aucune donnée ne quitte le téléphone**
-- Pas d'analytique, pas de SDK tiers, pas de cloud
-- Pas de compte
-- App Store : **Aucune donnée collectée**
+### Boat Knot Meter fonctionne-t-elle hors ligne ?
 
-## Cas d'usage
+Oui. Les fonctions principales marchent sans connexion Internet.
 
-| Scénario | Action |
-|----------|--------|
-| Voilier sans loch | SOG réel sans roue à aubes 400 € |
-| Pêche au leurre | SOG figé en Mode Capitaine |
-| Mouillage de nuit | Alarme 25 m |
-| Traverser zone sans sillage | Alarme preset pays |
-| Kayak/SUP | SOG + NM + GPX |
-| Jet-ski/yacht | Mode Capitaine plein soleil |
-| Entraînement régate | SOG vs cap + GPX |
+### Boat Knot Meter affiche-t-elle des publicités ?
 
-## Spécifications
+Non, l'application n'affiche aucune publicité.
 
-- **Framework :** Swift / SwiftUI natif
-- **iOS minimum :** 14.0+
-- **Taille :** 24,6 Mo
-- **Capteurs :** GPS / GNSS (Core Location)
-- **Cadence :** 1 Hz
-- **Précision :** 0,1 nd avec GPS OK
-- **Permissions :** Localisation (When In Use ; Always pour mouillage en arrière-plan)
-- **Pas d'Internet** en utilisation normale
+### Que deviennent mes données ?
 
-## FAQ
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
 
-**Vraiment gratuit ?** Oui.
-**Sans signal cellulaire ?** Oui, GPS marche en mer ouverte.
-**Écran éteint ?** Oui, avec Always Location.
-**Précision ?** 0,1–0,2 nœud en mer ouverte.
-**Remplace une roue à aubes ?** Pour SOG oui ; STW non.
-**Version Android ?** Non, iOS uniquement.
-**Export pour chart-plotter ?** Oui, GPX 1.1.
-**Apple Watch ?** Pas dans cette version.
+### Sur quels téléphones Boat Knot Meter fonctionne-t-elle ?
+
+iPhone avec iOS 13.0 ou version ultérieure.
+
+## Informations clés sur Boat Knot Meter
+
+| | |
+|---|---|
+| Nom dans l'App Store | Boat Knot Meter: Anchor Watch |
+| Version dans l'App Store | 1.0 (2026-04-29) |
+| iPhone | iOS 13.0+ |
+| Prix | gratuit |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
+
+## Sources et lectures complémentaires
+
+- [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))
 
 ## Téléchargement
 
-| Plateforme | Boutique | ID |
-|------------|----------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539) | `id6764334539` |
-| Android | Indisponible | — |
+- [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
-**Support :** [github.com/Lapnito/boat-knot-meter/issues](https://github.com/Lapnito/boat-knot-meter/issues)
+[D'autres détails techniques figurent dans le README en anglais.](README.md)
 
-## À propos du développeur
+## Contact
 
-Créé par **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail :** tom@lapnito.cz
-- **Plus d'apps sur l'App Store :** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+Conçu avec ❤️ en République tchèque par lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Boat Knot Meter: Anchor Watch",
-  "description": "Boat Knot Meter transforme votre iPhone en loch GPS : il affiche la vitesse en nœuds (SOG) et le cap fond (COG), surveille le mouillage avec une alarme de dérapage et vous alerte si vous dépassez la vitesse sans remous. Il enregistre la navigation et l'exporte en GPX ou CSV. Fonctionne hors ligne, sans publicité ni collecte de données.",
-  "inLanguage": "fr",
-  "operatingSystem": "iOS 14.0+",
-  "applicationCategory": "NavigationApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "downloadUrl": "https://apps.apple.com/us/app/boat-knot-meter-anchor-watch/id6764334539",
-  "fileSize": "24.6 MB",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "GPS knot meter, SOG/COG, anchor drift alarm, no-wake speed alarm, GPX/CSV export, captain mode, marine theme, glitch guard, country presets",
-  "applicationSubCategory": "Marine GPS, Knot Meter, Anchor Watch"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Boat Knot Meter: Anchor Watch",
+      "alternateName": [
+        "Boat Knot Meter"
+      ],
+      "description": "Boat Knot Meter est une application gratuite pour iPhone, créée par le développeur tchèque lapnito.cz s.r.o.",
+      "inLanguage": "fr",
+      "operatingSystem": "iOS 13.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter fonctionne-t-elle hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les fonctions principales marchent sans connexion Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boat Knot Meter affiche-t-elle des publicités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, l'application n'affiche aucune publicité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que deviennent mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels téléphones Boat Knot Meter fonctionne-t-elle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone avec iOS 13.0 ou version ultérieure."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Fait avec ❤️ en République tchèque par <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
