@@ -171,7 +171,7 @@ Open an issue at [github.com/Lapnito/boat-knot-meter/issues](https://github.com/
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/boat-knot-meter-anchor-watch-marine-gps) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 
