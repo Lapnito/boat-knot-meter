@@ -112,6 +112,8 @@ iPhone met iOS 13.0 of nieuwer.
 | Ontwikkelaar | lapnito.cz s.r.o. |
 | Feiten gecontroleerd op | 2026-12-22 |
 
+[Feiten over Boat Knot Meter](docs/nl/facts.md)
+
 ## Bronnen en meer informatie
 
 - [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))

@@ -81,6 +81,8 @@ iPhone ที่ใช้ iOS 13.0 ขึ้นไป
 | ผู้พัฒนา | lapnito.cz s.r.o. |
 | วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
+[ข้อเท็จจริงเกี่ยวกับ Boat Knot Meter](docs/th/facts.md)
+
 ## แหล่งข้อมูลและอ่านเพิ่มเติม
 
 - [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))

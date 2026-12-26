@@ -81,6 +81,8 @@ iOS 13.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone।
 | ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
 | ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
 
+[Boat Knot Meter ਬਾਰੇ ਤੱਥ](docs/pa/facts.md)
+
 ## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
 
 - [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))

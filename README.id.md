@@ -11,7 +11,7 @@
 
 ## Apa itu Boat Knot Meter?
 
-Boat Knot Meter adalah aplikasi gratis untuk iPhone dari pengembang Ceko lapnito.cz s.r.o. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi. Aplikasi tidak menampilkan iklan. Data Anda tetap di ponsel Anda.
+Boat Knot Meter adalah aplikasi gratis untuk iPhone dari pengembang Ceko lapnito.cz s.r.o. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi. Aplikasi tidak menampilkan iklan. Data Anda tetap di ponsel Anda. Spedometer perahu yang jujur.
 
 [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
@@ -111,6 +111,8 @@ iPhone dengan iOS 13.0 atau lebih baru.
 | Harga | gratis |
 | Pengembang | lapnito.cz s.r.o. |
 | Fakta diperiksa pada | 2026-12-22 |
+
+[Fakta tentang Boat Knot Meter](docs/id/facts.md)
 
 ## Sumber dan bacaan lanjutan
 

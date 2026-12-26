@@ -11,7 +11,7 @@
 
 ## Što je Boat Knot Meter?
 
-Boat Knot Meter je besplatna aplikacija za iPhone češkog razvojnog tima lapnito.cz s.r.o. Radi bez internetske veze i ne treba račun. Nema kupnji unutar aplikacije. Aplikacija ne prikazuje oglase. Vaši podaci ostaju na telefonu.
+Boat Knot Meter je besplatna aplikacija za iPhone češkog razvojnog tima lapnito.cz s.r.o. Radi bez internetske veze i ne treba račun. Nema kupnji unutar aplikacije. Aplikacija ne prikazuje oglase. Vaši podaci ostaju na telefonu. Iskreni brzinomjer broda. Stvarna GPS brzina na vodi, sa sidrenim stražarom i no-wake alarmom ugrađenima.
 
 [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
@@ -111,6 +111,8 @@ iPhone sa sustavom iOS 13.0 ili novijim.
 | Cijena | besplatno |
 | Razvojni programer | lapnito.cz s.r.o. |
 | Činjenice provjerene dana | 2026-12-22 |
+
+[Činjenice o aplikaciji Boat Knot Meter](docs/hr/facts.md)
 
 ## Izvori i dodatno čitanje
 

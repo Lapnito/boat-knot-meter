@@ -11,7 +11,7 @@
 
 ## Boat Knot Meter은(는) 무엇인가요?
 
-Boat Knot Meter은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 앱에 광고가 표시되지 않습니다. 데이터는 휴대폰에 그대로 남습니다.
+Boat Knot Meter은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 앱에 광고가 표시되지 않습니다. 데이터는 휴대폰에 그대로 남습니다. 요트맨, 낚시꾼, 소형 선박 소유자를 위한 보트 속도계. 딩기 또는 요트, 트롤링 낚시, 제트스키 또는 모터보트, 카약 또는 스탠드업 패들보드(SUP) — TrueFix Marine은 대지속도(SOG)를 노트 단위로, 필요할 때 0.1노트 정밀도로 보여줍니다.
 
 [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
@@ -111,6 +111,8 @@ iOS 13.0 이상을 실행하는 iPhone.
 | 가격 | 무료 |
 | 개발사 | lapnito.cz s.r.o. |
 | 정보 확인일 | 2026-12-22 |
+
+[Boat Knot Meter 기본 정보](docs/ko/facts.md)
 
 ## 출처 및 참고 자료
 

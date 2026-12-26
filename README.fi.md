@@ -11,7 +11,7 @@
 
 ## Mikä on Boat Knot Meter?
 
-Boat Knot Meter on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi.
+Boat Knot Meter on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Rehellinen veneen solmumittari. Aito GPS-vauhti vesillä, ankkurivahti ja nopeushälytys sisäänrakennettu.
 
 [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
@@ -111,6 +111,8 @@ iPhone, jossa on iOS 13.0 tai uudempi.
 | Hinta | ilmainen |
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
+
+[Tietoja: Boat Knot Meter](docs/fi/facts.md)
 
 ## Lähteet ja lisälukemista
 
