@@ -112,6 +112,8 @@ TrueFix Marine 是速度计与锚位看护，不是海图仪。无 AIS、无电�
 | 开发商 | lapnito.cz s.r.o. |
 | 信息核对日期 | 2026-12-22 |
 
+[Boat Knot Meter 基本信息](docs/zh-CN/facts.md)
+
 ## 资料来源与延伸阅读
 
 - [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))

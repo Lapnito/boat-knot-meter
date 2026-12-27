@@ -112,6 +112,8 @@ iPhone chạy iOS 13.0 trở lên.
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
+[Thông tin về Boat Knot Meter](docs/vi/facts.md)
+
 ## Nguồn và tài liệu đọc thêm
 
 - [Knot, the unit of speed (Wikipedia)](https://en.wikipedia.org/wiki/Knot_(unit))

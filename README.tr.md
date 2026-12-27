@@ -11,7 +11,7 @@
 
 ## Boat Knot Meter nedir?
 
-Boat Knot Meter, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
+Boat Knot Meter, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Dürüst tekne hız ölçer. Su üstünde gerçek GPS hızı, yerleşik demir nöbeti ve no-wake alarmıyla.
 
 [**App Store**](https://apps.apple.com/app/boat-knot-meter-anchor-watch/id6764334539)
 
@@ -111,6 +111,8 @@ iOS 13.0 veya üzeri sürüme sahip iPhone.
 | Fiyat | ücretsiz |
 | Geliştirici | lapnito.cz s.r.o. |
 | Bilgilerin kontrol tarihi | 2026-12-22 |
+
+[Boat Knot Meter hakkında bilgiler](docs/tr/facts.md)
 
 ## Kaynaklar ve ek okumalar
 
